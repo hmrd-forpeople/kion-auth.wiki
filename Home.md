@@ -1,1 +1,1 @@
-Welcome to the kion-auth wiki!
+This wiki contains information on installing, configuring, and running `kion-auth`. See the appropriate pages on the sidebar for more information.
